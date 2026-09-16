@@ -3494,3 +3494,4 @@ ts_utc,tier,source,symbol,name,price,change_ratio,volume,market_value
 2026-09-15T21:03:03Z,sector,SECTOR_D1,PHARMA,"Pharma AH 15adv/66dec",0,-0.0041,15,5.574306037760e12
 2026-09-15T21:03:03Z,sector,SECTOR_D1,OILGAS,"Oil+Gas AH 78adv/6dec best of day",0,0.0274,78,3.931680538624e12
 2026-09-15T21:03:03Z,sector,SECTOR_D1,INSUR,"Insurance AH 39adv/57dec",0,-0.0022,39,2.7303669326810474e12
+2026-09-16T13:04:17Z,gap,FEED_DOWN,WEBULL,"Webull MCP disconnected - requires reauth - no data this fire",0,0,0,0
