@@ -63,3 +63,16 @@ Record them as tier `holiday` or skip, but do not present them as live.
 Only ONE holiday marker per closed day. Later fires that same day should make
 a single snapshot call to confirm the feed is still replaying the prior close,
 then exit without recording or committing. Verify; never assume.
+
+## Connector outage
+
+If the Webull tools are absent AND `ToolSearch` finds nothing (not a prefix
+change — genuinely gone), the connector has dropped its authorization. That
+cannot be fixed from a scheduled fire; the user must re-authorize it in
+claude.ai connector settings.
+
+Log ONE `gap FEED_DOWN` row per outage and tell the user once. Later fires
+during the same outage should re-check via ToolSearch, then exit without
+recording and without committing — same verify-and-exit rule as a holiday.
+Resume normal recording on the first fire where the tools come back, and log
+a `gap FEED_UP` row marking the gap's end.
